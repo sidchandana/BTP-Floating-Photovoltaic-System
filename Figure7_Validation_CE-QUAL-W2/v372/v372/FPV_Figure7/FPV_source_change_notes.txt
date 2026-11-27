@@ -1,0 +1,9 @@
+Source changes in source_fpv/v3.72
+
+1. Added fpv_coupling.F90. It reads fpv_monthly_forcing.csv and fpv_parameters.csv from the model working directory, interpolates monthly drivers over the representative year, including a cyclic December-to-January transition, and calculates FPV shortwave, longwave, latent, and sensible surface fluxes. Module-to-water convection, radiation, and conduction are included.
+2. Modified temperature.F90. When the monthly FPV forcing file is present, W2 applies the FPV net surface heat flux at the top active layer and uses the FPV net shortwave flux for water-column attenuation. Without the forcing file, the standard W2 surface path is retained.
+3. Added fpv_coupling.F90 to the v3.72 Visual Fortran project.
+
+The water-temperature column in the forcing CSV is carried as a comparison reference only; it is read but not used by the heat-flux calculation. The Brazil source paper reports regression estimates for missing water-temperature records, so do not call the full monthly series direct measurements.
+
+The source was edited on macOS but not compiled or executed because this host has no Windows Intel Fortran toolchain. Have the Windows build checked before relying on results. The original v372 source archive and executable are not changed.

@@ -1,0 +1,26 @@
+Figure 7 input data audit
+
+Audit result
+The numerical monthly values in the prepared forcing file match the source workbook and the prepared Figures 4-6 simulation CSV. The workbook copy in validation matches the supplied Data-folder workbook byte-for-byte. This is a data/provenance check, not a CE-QUAL-W2 build or run.
+
+Data actually read by the modified model
+- run_case/fpv_monthly_forcing.csv: RH, air temperature, wind speed, horizontal irradiance, and the prepared HT_sim/Tpv_sim columns. The monthly series is linearly interpolated; horizontal irradiance scales the W2 shortwave time profile.
+- run_case/fpv_parameters.csv: heat-balance constants and FPV geometry/coverage inputs.
+- run_case/*.npt: archived Passauna reservoir geometry, hydrology, and control settings extracted from the supplied CE-QUAL-W2 model-results archive.
+
+How those inputs were prepared
+- Monthly RH, air temperature, wind, horizontal irradiance, and water-temperature reference values are from Brazil_FPV_validation_data.xlsx, Monthly_Data (Table A-6 values in Rahaman et al. 2023). The monthly Day values 1, 32, 60, 91, 121, 152, 182, 213, 244, 274, 305, and 335 are approximate indices supplied in that workbook, not exact observation dates.
+- HT_sim and Tpv_sim are from FPV_Brazil_monthly_results.csv / Figs4_6_simulated.csv. Those columns match row by row. They are previous model results, not measured data.
+- The water-temperature series is kept only for post-run comparison and is not fed back into the surface-flux calculation. Rahaman et al. say missing water-temperature values were estimated by regression. Treat the monthly series as source-reported reference values, not necessarily twelve independent field observations.
+- LD=0.733 is calculated from the row-spacing equation in paper9 using L=1.9 m, beta=15 degrees, and |latitude|=25.51 degrees. gamma=0.30 is a provisional assumption because no numeric gamma value is reported in paper9. It must be calibrated, and results should be described as approximate.
+- Other parameter values are from the Brazil validation workbook / paper9 nomenclature: tau-alpha 0.95, Abg 0.002, water albedo 0.082, emissivities 0.91/0.96, kPV 10.76066 W/m/K, kSupport 0.35 W/m/K, module thickness 0.04 m, support thickness 0.002 m, support area ratio 0.5, module dimensions 1.9 x 0.991 m, tilt 15 degrees.
+
+Data not used as model forcing
+- The hourly NASA POWER CSV files in the Data folder are not read by this package. The model uses the monthly site values above and the W2 case's own daily/time-step radiation shape.
+- Brazil_FPV_validation_data.xlsx is bundled for traceability, not read by the Fortran model.
+- Water temperature is not used to calculate simulated water temperature.
+
+Known limits
+- The archived Passauna hydrodynamic case and the monthly Brazil FPV measurements are not a fully matched, same-period field dataset.
+- Monthly interpolation is not equivalent to the paper's high-frequency forcing or original calibrated model.
+- The modified Fortran source is not compiled or run. Windows compiler/build and W2 output checks remain necessary.

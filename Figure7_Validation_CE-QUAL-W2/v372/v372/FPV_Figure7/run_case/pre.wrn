@@ -1,0 +1,75 @@
+Upstream selective withdrawal bottom layer [KBUSP=2] < segment bottom active layer [KB=21] for spillway 1
+Upstream selective withdrawal bottom layer [KBUGT=19] < segment bottom active layer [KB=20] for gate 1
+Gate coefficient b1 [B1GT] = 0 for gate 1
+Bottom selective withdrawal layer [KBWD=4] < bottom active layer [KB=17] for withdrawal 1
+Initial constituent concentration = 0 for constituent 2 in waterbody 1
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for branch 2
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 1
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 2
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 3
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 4
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 5
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 6
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 7
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 8
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 9
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 10
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 11
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 12
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 13
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 14
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 15
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 16
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 17
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 18
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 19
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 20
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 21
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 22
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 23
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 24
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 25
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 26
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 27
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 28
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 29
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 30
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 31
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 32
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 33
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 34
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 35
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 36
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 37
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 38
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 39
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 40
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 41
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 42
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 43
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 44
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 45
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 46
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 47
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 48
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 49
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 50
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 51
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 52
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 53
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 54
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 55
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 56
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 57
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 58
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 59
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 60
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 61
+Constituent 2 is " ON", but inflow constituent concentration is "OFF" for tributary 62
+Constituent 2 is " ON", but precipitation constituent concentration is "OFF" for  branch 1
+Constituent 2 is " ON", but precipitation constituent concentration is "OFF" for  branch 2
+Short wave solar radiation absorption [BETA=.100] < 0.3 for waterbody 1
+Oxygen to algal respiration stoichiometry [O2AR=.000] /= 1.1 for algal group2
+Oxygen to algal production stoichiometry [O2AG=.000] /= 1.4 for algal group2
+Oxygen to algal respiration stoichiometry [O2AR=.000] /= 1.1 for algal group3
+Oxygen to algal production stoichiometry [O2AG=.000] /= 1.4 for algal group3
